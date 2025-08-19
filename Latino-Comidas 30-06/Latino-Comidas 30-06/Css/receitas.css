@@ -1,0 +1,33 @@
+.receita
+{
+    background-color: rgb(207, 203, 203);
+
+}
+
+
+
+ul
+{
+    list-style:square;
+    border:crimson solid;
+    font-size: 30px;
+    color: red;
+}
+
+ol
+{
+     border:crimson solid;
+    font-size: 30px;
+    list-style: decimal;
+    color: red;
+    padding-left: 50px;
+}
+
+i
+{
+    color: black;
+}
+li::marker
+{
+   padding: 20px;
+}
