@@ -1,0 +1,22 @@
+@charset "UTF-8";
+
+textarea
+{
+    resize: horizontal;
+    max-width: 940px;
+}
+
+body
+{
+    background-color: rgb(163, 161, 161);
+}
+
+h2
+{
+    text-align: center;
+}
+.box
+{
+    margin-left: 20px;
+}
+

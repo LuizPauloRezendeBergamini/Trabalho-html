@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+      <meta charset="UTF-8">
+      <title>Contato</title>
+      <link rel="stylesheet" href="Css/geral.css">
+      <link rel="stylesheet" href="Css/contato.css">
+      <link rel="icon" type="image/x-icon" href="Imagens/favicon.ico">
+      
+    </head>
+    <!-- Integrantes do Grupo: Eduardo Kenji de Ávila Oshiro ,João Pedro Pereira de Medeiros e Luiz Paulo Rezende Bergamini -->
+    <body>
+      <header>
+        <a href="Inicio.html" class="cab" title="Inicio.html">Inicio</a>
+        <a href="Sobre.html" class="cab">Sobre</a>
+        <a href="paises.html" class="cab" title="Paises.html">Paises</a>
+        <a href="Receitas.html" class="cab">Receitas</a>
+        <a href="Contato.html" class="cab">Contatos</a>
+      </header>
+      <main>
+        <div class="princ">
+          <h2>Entre em Contato</h2>
+          <p>Estamos sempre à disposição para ouvir suas dúvidas e sugestões. Preencha o formulário abaixo ou utilize outros canais de comunicação.</p>
+        
+          <h3>Formulário de Contato</h3>
+          <form>
+            <fieldset>
+              <fieldset>
+              <legend>Seus dados</legend>
+              Nome completo*: <input type="text" placeholder="Digite o seu Nome:" required><br>
+              E-mail*: <input type="email" placeholder="Digite o seu E-mail:" required><br>
+              Telefone: <input type="text" placeholder="(XX) XXXXX-XXXX" required><br>
+              Cidade: <input type="text" placeholder="Digite sua Cidade" required><br>
+              <label for="estado">Estado:</label>
+              <select id="estado" name="estado"  required>
+                <option value="">Selecione um estado</option>
+                <option value="ac">Acre</option>
+                <option value="al">Alagoas</option>
+                <option value="ap">Amapá</option>
+                <option value="am">Amazonas</option>
+                <option value="ba">Bahia</option>
+                <option value="ce">Ceará</option>
+                <option value="df">Distrito Federal</option>
+                <option value="es">Espírito Santo</option>
+                <option value="go">Goiás</option>
+                <option value="ma">Maranhão</option>
+                <option value="mt">Mato Grosso</option>
+                <option value="ms">Mato Grosso do Sul</option>
+                <option value="mg">Minas Gerais</option>
+                <option value="pa">Pará</option>
+                <option value="pb">Paraíba</option>
+                <option value="pr">Paraná</option>
+                <option value="pe">Pernambuco</option>
+                <option value="pi">Piauí</option>
+                <option value="rj">Rio de Janeiro</option>
+                <option value="rn">Rio Grande do Norte</option>
+                <option value="rs">Rio Grande do Sul</option>
+                <option value="ro">Rondônia</option>
+                <option value="rr">Roraima</option>
+                <option value="sc">Santa Catarina</option>
+                <option value="sp">São Paulo</option>
+                <option value="se">Sergipe</option>
+                <option value="to">Tocantins</option>
+              </select>
+              </fieldset>
+            <fieldset>
+              
+                <legend>Sua mensagem</legend>
+              Assunto*: 
+              <select name="assunto" required>
+                <option value="">Selecione</option>
+                <option value="duvida">Dúvidas sobre uma receita</option>
+                <option value="sugestao">Sugestão de receitas</option>
+                <option value="relato">Relato de erro</option>
+              
+              </select>
+                
+                
+            <br>  Mensagem*:<br>
+              <textarea rows="4" cols="50"  required>Digite a sua Mensagem</textarea><br>
+            </fieldset>
+        
+            <fieldset>
+              <legend>Preferências</legend>
+              Interesses em Culinária:<br><br>
+              <input class="box" type="checkbox"> Culinária Sul Americana
+              <input class="box" type="checkbox"> Culinária Centro Americana
+              <input class="box" type="checkbox"> Culinária Norte Americana
+              
+              <br><br>
+        
+              Como conheceu a Latinos-Comidas? <br><br>
+              <input class="box" type="radio" name="origem"> Google
+              <input class="box" type="radio" name="origem"> Redes Sociais
+              <input class="box" type="radio" name="origem"> Indicação de amigos
+              <input class="box" type="radio" name="origem"> Outro meio<br><br>
+        
+              <input type="checkbox"> Desejo receber novidades por e-mail
+            </fieldset>
+            <fieldset>
+                <legend>Arquivos e envio</legend>
+                <label for="arquivo">Enviar foto ou documento (opcional):</label>
+                <input type="file" id="arquivo" name="arquivo"><br><br>
+
+                <button type="submit">Enviar mensagem</button>
+                <button type="reset">Limpar formulário</button>
+            </fieldset>
+          </form>
+        
+          <p>* Campos obrigatórios</p>
+        
+          <h3>Outros Canais de Contato</h3>
+          <p><strong>E-mail</strong><br>
+          contato@Latinos-Comidas.com<br>
+        
+          <p><strong>Telefone</strong><br>
+          (11) 98765-4321 (WhatsApp)<br>
+        
+          <h3>Redes Sociais</h3>
+          <p>
+            Instagram: @Latinos-Comidas<br>
+            Facebook: /Latinos-Comidas<br>
+          </p>
+        </div>
+      </main>
+  </body>
+</html>
+  
